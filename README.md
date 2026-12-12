@@ -4,12 +4,12 @@
 
 自制的17谐波赤道仪，采用了两台17谐波和两只42步进电机
 
-教程https://www.bilibili.com/video/BV1A7Lq6nEEo/?spm_id_from=333.1387.upload.video_card.click&vd_source=d0476bc23ee15909b0cea5e7ea9d3f81
+💻教程https://www.bilibili.com/video/BV1A7Lq6nEEo/?spm_id_from=333.1387.upload.video_card.click&vd_source=d0476bc23ee15909b0cea5e7ea9d3f81
 分有不同章节
 文件会不断完善（可以根据使用手感联系我改进）
 
 
-制作注意事项
+‼️制作注意事项
 
 1. 电路板做绝缘
 2. 自己焊板子塞不下别硬塞，容易损坏硬件（预留空间64*85*20mm）
@@ -39,22 +39,24 @@ https://item.taobao.com/item.htm?id=711171186832&skuId=4986207825026&spm=a21m98.
 2. 部件到手对照模型和配图检查，避免遗漏
 3. 定期给减速器换油上油（一个季度到半年一次）；检查同步带张紧程度，根据实际天气变化适度调节绷紧；检查螺丝松动情况，如有松动请拧紧
 
-轴固定方案说明：
+💻轴固定方案说明：
 bilibili视频链接
 
 https://www.bilibili.com/video/BV1gnbC6SES5/?spm_id_from=333.1387.homepage.video_card.click&vd_source=d0476bc23ee15909b0cea5e7ea9d3f81
 
 装配方法在此
 
-注意：轴承要完全贴合法兰盖上端
+‼️注意：轴承要完全贴合法兰盖上端
 
-改进说明：
-1。铝合金涨价，导致现在下单总价格在1350~1400元左右，不用怀疑报价错了
+⚙️改进说明：
+1。铝合金涨价，导致现在下单总价格在1350~1400元左右，不用怀疑报价错了😅
 
 2。up在实测时发现1.8和0.9的电机在小黑这样的负载下精度差不多，所以建议使用高度38mm，48mm（装赤经）的1.8步距角42步进电机，相同价格下还能增加扭矩，大负载更保险
 
-3。12齿同步轮之前的配图是错的，规格和普通的并不一样，把up骗过去了，直到最近再次下单才发现，现在更正过来了（库梵三维同步轮链接https://item.taobao.com/item.htm?id=938616088700&mi_id=00007RkqUxnmneNxC_S49enKIOpwBa1LdKcbljlrr5sXSU0&spm=tbpc.boughtlist.suborder_itempic.d938616088700.415d2e8dO3F4iC&sku_properties=382185442%3A38250351）
+3。库梵三维12齿2GT同步轮链接https://item.taobao.com/item.htm?id=938616088700&mi_id=00007RkqUxnmneNxC_S49enKIOpwBa1LdKcbljlrr5sXSU0&spm=tbpc.boughtlist.suborder_itempic.d938616088700.415d2e8dO3F4iC&sku_properties=382185442%3A38250351
 
-5.磨合时间大概在1~2个晚上（每个晚上按7h算），刚开始导星不理想不要紧，配合导星助手，精度会渐渐提高
+5.磨合时间大概在1~2个晚上（每个晚上按7h算），刚开始导星不理想不要紧，配合导星助手，精度会渐渐提高📈📉📈📉📈📉
 
-4.磨合好的机器（精度可以长时间保持0.6~0.7区间，赤经赤纬趋势线几乎水平且曲线类似正弦波，波峰波谷间隔均匀，高度均匀）在实测时有偶尔导星精度冲上1.1~1.2的情况，会很快回落，属正常现象
+4.磨合好的机器（精度可以长时间保持0.6~0.7区间，赤经赤纬趋势线几乎水平且曲线类似正弦波，波峰波谷间隔均匀，高度均匀）在实测时有偶尔导星精度冲上1.1~1.2的情况，会很快回落，属正常现象🥰
+
+制作不易，给个⭐吧🥰
