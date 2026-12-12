@@ -1,4 +1,7 @@
 # F17-ONSTEP-Harmonic-Equatorial-Mount
+
+**A lightweight, high-precision DIY harmonic equatorial mount powered by ONSTEP, designed for portable deep-sky astrophotography.**
+
 自制的17谐波赤道仪，采用了两台17谐波和两只42步进电机
 
 教程https://www.bilibili.com/video/BV1A7Lq6nEEo/?spm_id_from=333.1387.upload.video_card.click&vd_source=d0476bc23ee15909b0cea5e7ea9d3f81
